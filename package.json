@@ -1,0 +1,21 @@
+{
+  "name": "country-weather-info",
+  "version": "1.0.0",
+  "description": "برنامج للحصول على معلومات الدولة والطقس",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.13.4",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "weather",
+    "country",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT"
+}
